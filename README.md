@@ -34,7 +34,7 @@ forward2me 現時提供五個海外倉庫地址，分別位於英國（普通倉
 
 據官網介紹，德國轉運倉位於一個名為 Merseburg 的小鎮，距離萊比錫（Leipzig）僅約 30 分鐘車程。萊比錫／哈勒國際機場（Leipzig/Halle Airport）正是 DHL 旗下專門負責空運的 DHL Aviation 歐洲主要樞紐，因此使用 forward2me 德國倉轉運至歐洲境內收貨地址，速度相較其他轉運公司可說是數一數二快。此外，Amazon 在萊比錫設有佔地 75,000 平方米的配送中心，利用其德國倉於德國 Amazon 網購轉運，理論上在派送時效方面亦具明顯優勢。
 
-![](forward2me4.jpg)
+![](forward2me4.jpeg)
 
 ## 包裹进仓与转发
 
